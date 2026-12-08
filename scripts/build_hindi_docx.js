@@ -48,7 +48,7 @@ function asciiWidthFactor(text) {
 
 function splitTitleLines(title, charsPerLine) {
   if (title.length <= charsPerLine) return [title];
-  const breakAfter = new Set(["...", ";:!?".split(""), ..."-_/", " ", "\t", "\u2014", "\u2013"]);
+  const breakAfter = new Set([..., ";:!?".split(""), ..."-_ /", " ", "\t", "\u2014", "\u2013"]);
   const lines = [];
   let remaining = title;
   while (remaining.length > charsPerLine) {
@@ -256,17 +256,17 @@ function questionBlock(qNo, q) {
 function answerBlocks(a) {
   const blocks = [];
   if (safeText(a.brief)) {
-    blocks.push(hindiLabel("\u0938\u0902\u0915\u094d\u0937\u093f\u092a\u094d\u0924 \u0909\u0924\u094d\u0924\u0930"));
+    blocks.push(hindiLabel("संक्षिप्त उत्तर"));
     blocks.push(hindiPara(a.brief));
   }
   if (safeText(a.main)) {
-    blocks.push(hindiLabel("\u092e\u0941\u0916\u094d\u092f \u0935\u093f\u0935\u0947\u091a\u0928"));
+    blocks.push(hindiLabel("मुख्य विवेचन"));
     for (const para of String(a.main).split("\n").map(s => s.trim()).filter(Boolean)) {
       blocks.push(hindiPara(para));
     }
   }
   if (safeText(a.conclusion)) {
-    blocks.push(hindiLabel("\u0928\u093f\u0937\u094d\u0915\u0930\u094d\u0937"));
+    blocks.push(hindiLabel("निष्कर्ष"));
     blocks.push(hindiPara(a.conclusion));
   }
   if (blocks.length === 0 && safeText(a.raw)) {
@@ -321,8 +321,8 @@ for (const q of SEL) {
 const howToUse = [
   h1("How to Use This Guide"),
   bodyEn("This guide contains model answers in Hindi for the 86 most repeated questions of the LL.B. (Hons.) 3-Year course. The questions were identified by analysing all 431 question papers of this collection - 20 exam sessions from December 2015 to November 2025, covering every semester (1 to 6). For every subject, the questions that were repeated in the largest number of exam sessions were selected, so each entry here carries a high probability of appearing again."),
-  bodyEn("Each entry shows the question exactly as it appeared in the university papers, followed by the number of sessions in which it was asked. The answer is given in Hindi in three parts: \u0938\u0902\u0915\u094d\u0937\u093f\u092a\u094d\u0924 \u0909\u0924\u094d\u0924\u0930 (short answer - the 2-3 sentence summary to memorise first), \u092e\u0941\u0916\u094d\u092f \u0935\u093f\u0935\u0947\u091a\u0928 (detailed answer - provisions, principles and leading cases) and \u0928\u093f\u0937\u094d\u0915\u0930\u094d\u0937 (conclusion). Difficult legal terms are followed by their English equivalent in brackets."),
-  bodyEn("Use this guide together with the rest of the question bank: the 'Year N - Semester M' folders hold the full question papers of every subject, '03 Repeated Questions - Frequency Analysis.xlsx' lists every question repeated in 2 or more sessions with its exact session list, and '00 Master Index.xlsx' catalogues all 431 papers. A practical study plan: first revise the \u0938\u0902\u0915\u094d\u0937\u093f\u092a\u094d\u0924 \u0909\u0924\u094d\u0924\u0930 of all questions of your subject, then study the \u092e\u0941\u0916\u094d\u092f \u0935\u093f\u0935\u0947\u091a\u0928 of each, and finally test yourself against the actual papers of the last two sessions."),
+  bodyEn("Each entry shows the question exactly as it appeared in the university papers, followed by the number of sessions in which it was asked. The answer is given in Hindi in three parts: संक्षिप्त उत्तर (short answer - the 2-3 sentence summary to memorise first), मुख्य विवेचन (detailed answer - provisions, principles and leading cases) and निष्कर्ष (conclusion). Difficult legal terms are followed by their English equivalent in brackets."),
+  bodyEn("Use this guide together with the rest of the question bank: the 'Year N - Semester M' folders hold the full question papers of every subject, '03 Repeated Questions - Frequency Analysis.xlsx' lists every question repeated in 2 or more sessions with its exact session list, and '00 Master Index.xlsx' catalogues all 431 papers. A practical study plan: first revise the संक्षिप्त उत्तर of all questions of your subject, then study the मुख्य विवेचन of each, and finally test yourself against the actual papers of the last two sessions."),
   new Paragraph({
     keepNext: true,
     spacing: { before: 200, after: 80, line: 312 },
@@ -340,11 +340,11 @@ const howToUse = [
   new Paragraph({
     spacing: { before: 200, after: 60, line: 312 },
     children: [new TextRun({
-      text: "\u0939\u093f\u0902\u0926\u0940 \u092e\u0947\u0902 \u0928\u094b\u091f", bold: true, size: 24, color: P.primary, font: HINDI_FONT,
+      text: "हिंदी में नोट", bold: true, size: 24, color: P.primary, font: HINDI_FONT,
     })],
   }),
-  hindiPara("\u092f\u0939 \u092e\u093e\u0930\u094d\u0917\u0926\u0930\u094d\u0936\u093f\u0915\u093e \u0906\u0908.\u090f\u0932.\u092c\u0940. 3-\u0935\u0930\u094d\u0937\u0940\u092f \u092a\u093e\u0920\u094d\u092f\u0915\u094d\u0930\u092e \u0915\u0947 86 \u0938\u0930\u094d\u0935\u093e\u0927\u093f\u0915 \u0926\u094b\u0939\u0930\u093e\u090f \u0917\u090f \u092a\u094d\u0930\u0936\u094d\u0928\u094b\u0902 \u0915\u0947 \u0939\u093f\u0902\u0926\u0940 \u092e\u0949\u0921\u0932 \u0909\u0924\u094d\u0924\u0930 \u0926\u0947\u0924\u0940 \u0939\u0948\u0964 \u092a\u094d\u0930\u0924\u094d\u092f\u0947\u0915 \u0909\u0924\u094d\u0924\u0930 \u0924\u0940\u0928 \u092d\u093e\u0917\u094b\u0902 \u092e\u0947\u0902 \u0939\u0948 - \u0938\u0902\u0915\u094d\u0937\u093f\u092a\u094d\u0924 \u0909\u0924\u094d\u0924\u0930, \u092e\u0941\u0916\u094d\u092f \u0935\u093f\u0935\u0947\u091a\u0928 \u0914\u0930 \u0928\u093f\u0937\u094d\u0915\u0930\u094d\u0937\u0964 \u092a\u0939\u0932\u0947 \u0938\u092d\u0940 \u092a\u094d\u0930\u0936\u094d\u0928\u094b\u0902 \u0915\u0947 \u0938\u0902\u0915\u094d\u0937\u093f\u092a\u094d\u0924 \u0909\u0924\u094d\u0924\u0930 \u092f\u093e\u0926 \u0915\u0930\u0947\u0902, \u092b\u093f\u0930 \u0935\u093f\u0938\u094d\u0924\u093e\u0930 \u0909\u0924\u094d\u0924\u0930 \u092a\u0922\u093c\u0947\u0902 \u0914\u0930 \u0905\u0902\u0924\u093f\u092e \u092a\u093f\u091b\u0932\u0947 \u0926\u094b \u0938\u0924\u094d\u0930\u094b\u0902 \u0915\u0947 \u092a\u094d\u0930\u0936\u094d\u0928\u092a\u0924\u094d\u0930\u094b\u0902 \u0938\u0947 \u0938\u094d\u0935\u092f\u0902 \u0915\u093e \u092a\u0930\u0940\u0915\u094d\u0937\u0923 \u0915\u0930\u0947\u0902\u0964"),
-  hindiPara("\u0915\u0943\u092a\u092f\u093e \u0927\u094d\u092f\u093e\u0928 \u0926\u0947\u0902: \u092f\u0947 \u0909\u0924\u094d\u0924\u0930 \u090f\u0915 \u092d\u093e\u0937\u093e-\u092e\u0949\u0921\u0932 (AI) \u0926\u094d\u0935\u093e\u0930\u093e \u092c\u0928\u093e\u090f \u0917\u090f \u0938\u0902\u0926\u0930\u094d\u092d \u0909\u0924\u094d\u0924\u0930 \u0939\u0948\u0902\u0964 \u092a\u0930\u0940\u0915\u094d\u0937\u093e \u092e\u0947\u0902 \u0932\u093f\u0916\u0928\u0947 \u0938\u0947 \u092a\u0939\u0932\u0947 \u0905\u092a\u0928\u0947 \u092a\u093e\u0920\u094d\u092f\u092a\u0941\u0938\u094d\u0924\u0915, \u0905\u0927\u093f\u0928\u093f\u092f\u092e \u0915\u0947 \u092e\u0942\u0932 \u092a\u093e\u0920 \u0914\u0930 \u0936\u093f\u0915\u094d\u0937\u0915 \u0915\u0947 \u0928\u093f\u0930\u094d\u0926\u0947\u0936 \u0938\u0947 \u092e\u093f\u0932\u093e\u0928 \u0915\u0930 \u0932\u0947\u0902\u0964 \u092a\u094d\u0930\u0936\u094d\u0928\u094b\u0902 \u0915\u093e \u092a\u093e\u0920 \u0938\u094d\u0915\u0948\u0928 \u0915\u0940 \u0917\u0908 \u092a\u094d\u0930\u0924\u093f\u0932\u093f\u092a\u093f\u092f\u094b\u0902 \u0938\u0947 OCR \u0926\u094d\u0935\u093e\u0930\u093e \u0928\u093f\u0915\u093e\u0932\u093e \u0917\u092f\u093e \u0939\u0948, \u0907\u0938\u0932\u093f\u090f \u0915\u0941\u0932 \u0936\u092c\u094d\u0926\u094b\u0902 \u092e\u0947\u0902 \u0925\u094b\u0921\u093c\u0940 \u0924\u094d\u0930\u0941\u091f\u093f \u0938\u0902\u092d\u0935 \u0939\u0948\u0964"),
+  hindiPara("यह मार्गदर्शिका आई.एल.बी. 3-वर्षीय पाठ्यक्रम के 86 सर्वाधिक दोहराए गए प्रश्नों के हिंदी मॉडल उत्तर देती है। प्रत्येक उत्तर तीन भागों में है - संक्षिप्त उत्तर, मुख्य विवेचन और निष्कर्ष। पहले सभी प्रश्नों के संक्षिप्त उत्तर याद करें, फिर विस्तृत उत्तर पढ़ें और अंतिम पिछले दो सत्रों के प्रश्नपत्रों से स्वयं का परीक्षण करें।"),
+  hindiPara("कृपया ध्यान दें: ये उत्तर एक भाषा-मॉडल (AI) द्वारा बनाए गए सांदर्भिक उत्तर हैं। परीक्षा में लिखने से पहले अपने पाठ्यपुस्तक, अधिनियम के मूल पाठ और शिक्षक के निर्देश से मिलान कर लें। प्रश्नों का पाठ स्कैन की गई प्रतिलिपियों से OCR द्वारा निकाला गया है, इसलिए कुल शब्दों में थोड़ी त्रुटि संभव है।"),
 ];
 
 const semTitles = {
@@ -377,7 +377,7 @@ for (const sem of [1, 2, 3, 4, 5, 6]) {
       bodyChildren.push(new Paragraph({
         spacing: { after: 100, line: 312 },
         children: [new TextRun({
-          text: "[\u0907\u0938 \u092a\u094d\u0930\u0936\u094d\u0928 \u0915\u093e \u0909\u0924\u094d\u0924\u0930 \u0938\u092e\u0941\u092a\u093e\u0926\u093f\u0924 \u0928\u0939\u0940\u0902 \u0939\u0948 - \u0915\u0943\u092a\u092f\u093e \u092a\u0941\u0928\u0930\u094d\u092a\u094d\u0930\u093e\u092a\u094d\u0924 \u0915\u0930\u0947\u0902]",
+          text: "[इस प्रश्न का उत्तर उपलब्ध नहीं है - कृपया पुनः त्रुटि करें]",
           italics: true, size: 22, color: "707070", font: HINDI_FONT,
         })],
       }));
@@ -415,12 +415,12 @@ const doc = new Document({
       },
       children: buildCoverR1({
         title: "Most Repeated Questions",
-        subtitle: "LL.B. 3-Year \u00b7 \u0938\u0947\u092e\u0947\u0938\u094d\u091f\u0930 1-6 \u00b7 \u0939\u093f\u0902\u0926\u0940 \u092e\u0949\u0921\u0932 \u0909\u0924\u094d\u0924\u0930",
+        subtitle: "LL.B. 3-Year · सेमेस्टर 1-6 · हिंदी मॉडल उत्तर",
         englishLabel: "LL.B. 3-YEAR QUESTION BANK",
         metaLines: [
           "86 most-repeated questions across 36 subjects",
-          "Drawn from 431 question papers \u00b7 20 exam sessions \u00b7 Dec 2015 - Nov 2025",
-          "\u092a\u094d\u0930\u0924\u094d\u092f\u0947\u0915 \u0909\u0924\u094d\u0924\u0930: \u0938\u0902\u0915\u094d\u0937\u093f\u092a\u094d\u0924 \u0909\u0924\u094d\u0924\u0930 \u00b7 \u092e\u0941\u0916\u094d\u092f \u0935\u093f\u0935\u0947\u091a\u0928 \u00b7 \u0928\u093f\u0937\u094d\u0915\u0930\u094d\u0937",
+          "Drawn from 431 question papers · 20 exam sessions · Dec 2015 - Nov 2025",
+          "प्रत्येक उत्तर: संक्षिप्त उत्तर · मुख्य विवेचन · निष्कर्ष",
         ],
         footerLeft: "LL.B. 3-Year Question Bank",
         footerRight: "December 2026",
@@ -458,7 +458,7 @@ const doc = new Document({
           children: [new Paragraph({
             alignment: AlignmentType.CENTER,
             children: [new TextRun({
-              text: "LL.B. 3-Year \u00b7 Most Repeated Questions \u00b7 Hindi Model Answers",
+              text: "LL.B. 3-Year · Most Repeated Questions · Hindi Model Answers",
               size: 18, color: "808080", font: EN_FONT,
             })],
           })],

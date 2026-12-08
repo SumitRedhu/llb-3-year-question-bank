@@ -1,6 +1,6 @@
 # Adding the large files to this repository
 
-The PDF/xlsx/docx deliverables (~330 MB, 44 files) and the twelve JSON data files (up to 1.3 MB each) are added by the repository owner — they cannot be pushed through the API connection that writes the text files, and the JSONs are too large for it. Everything here is well inside GitHub's limits:
+The PDF/xlsx/docx deliverables (~330 MB, 44 files) and the twelve JSON data files (up to 1.3 MB each) are added by the repository owner — binaries cannot go through the API connection that writes the text files, and the JSONs are too large for it. Everything here is well inside GitHub's limits:
 
 - largest single file: **16.4 MB** (web upload limit: 25 MB per file — no problem),
 - files still to add: the `LLB 3-Year Question Bank` folder, the two session PDFs, and the `data/` folder — 58 files in one drag (web upload limit: 100 files per drag),
