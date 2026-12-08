@@ -50,10 +50,10 @@ RE_PAPER_NO = re.compile(
     r"^(\d\s+)?[^0-9]{0,3}[:;.\-—+~]*\s*(9[4-9]\d{2})\s*[-—\s]*\s*(-?[A-Z])?\s*(\(\s*(?:old|new)\s*\))?\s*$")
 RE_MONTH_YEAR = re.compile(
     r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|noveaber|novenber|novernber|"
-    r"novewber|noveber|novetber|decewber|oecember|decmber|decem)[a-z]{0,6}\s*[,\.\-—:]*\s*(19|20)(\d{2})", re.I)
+    r"novewber|noveber|novetber|decewber|oecember|decmber|decem)[a-z]{0,6}\s*[,.\-—:]*\s*(19|20)(\d{2})", re.I)
 RE_CODE = re.compile(r"(?:code|paper)\s*[:\-—.]*\s*([A-Z]?\d{2,4}(?:[/-]\d{2,4})*(?:-?[A-Z])?)", re.I)
-RE_YEAR3 = re.compile(r"3(?:st|nd|rd|th)?\s*[- )\]}.:,;'"]?\s*(?:years?|yrs?)\b", re.I)
-RE_YEAR5 = re.compile(r"(?:5|8)(?:st|nd|rd|th)?\s*[- )\]}.:,;'"]?\s*(?:years?|yrs?)\b", re.I)
+RE_YEAR3 = re.compile(r"3(?:st|nd|rd|th)?\s*[- )\]}.:,;'\"]?\s*(?:years?|yrs?)\b", re.I)
+RE_YEAR5 = re.compile(r"(?:5|8)(?:st|nd|rd|th)?\s*[- )\]}.:,;'\"]?\s*(?:years?|yrs?)\b", re.I)
 RE_SEM_TOK = re.compile(
     r"\b(IX|IV|VIII|VII|VI|V|III|II|I|X|10|11|9|8|7|6|5|4|3|2|1)\s*"
     r"(?:st|nd|rd|th|[a-z»°?]{0,2})?\s*"
