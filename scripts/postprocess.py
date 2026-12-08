@@ -61,7 +61,7 @@ PATCHES = {
                    "sem3": "5th", "paper_no": "9651"},
     ("2023", 1): {"session": "Nov 2023",
                   "subject": "LAND LAWS, TENANCY & PANCHAYAT (w.e.f. May-19)",
-                   "sem3": "6th", "paper_no": "9654-A"},
+                  "sem3": "6th", "paper_no": "9654-A"},
     ("2018may", 11): {"session": "May 2018"},   # 'May 2017' was the w.e.f. date
 }
 

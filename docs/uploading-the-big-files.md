@@ -1,22 +1,22 @@
 # Adding the large files to this repository
 
-The PDF/xlsx/docx deliverables (~330 MB, 44 files) are binary and are added by the repository owner — they cannot be pushed through the API connection that writes the text files (README, docs, scripts, data). Everything here is well inside GitHub's limits:
+The PDF/xlsx/docx deliverables (~330 MB, 44 files) and the twelve JSON data files (up to 1.3 MB each) are added by the repository owner — they cannot be pushed through the API connection that writes the text files, and the JSONs are too large for it. Everything here is well inside GitHub's limits:
 
 - largest single file: **16.4 MB** (web upload limit: 25 MB per file — no problem),
-- total files in the repo: **96** (web upload limit: 100 files per drag — if a single drag complains, upload the folders one at a time),
+- files still to add: the `LLB 3-Year Question Bank` folder, the two session PDFs, and the `data/` folder — 58 files in one drag (web upload limit: 100 files per drag),
 - no file approaches the 100 MB git limit, so **Git LFS is not needed**.
 
 ## Option A — browser upload (no tools needed)
 
 1. Open this repository on github.com.
 2. Click **Add file → Upload files** (or just drag files onto the repository's file list).
-3. Drag the contents of the repo bundle (the `LLB 3-Year Question Bank` folder, the two session PDFs, `scripts/`, `data/`, `docs/`, `README.md`, `.gitignore`) into the upload area. Dragging a folder preserves its structure. If you already have the `LLB 3-Year Question Bank` folder from the original delivery, you only need to add that plus the two session PDFs — the text parts are small and can also be pushed by the assistant.
+3. Drag the `LLB 3-Year Question Bank` folder, the two session PDFs (`LLB 3 Year May 2025.pdf` and `LLB 3 Year Nov 2025.pdf`), and the `data/` folder into the upload area — dragging a folder preserves its structure. The small text files (README, `.gitignore`, `docs/`, `scripts/`, `data/README.md`, `data/papers-index.csv`) are already in the repository; re-uploading identical files is harmless (identical content produces no change).
 4. Write a short commit message (e.g. "Add question bank 2015-2025") and click **Commit changes**.
 
 ## Option B — git command line
 
 ```bash
-git clone https://github.com/<your-user>/llb-3-year-question-bank.git
+git clone https://github.com/SumitRedhu/llb-3-year-question-bank.git
 cd llb-3-year-question-bank
 # copy everything from the unzipped bundle into this folder, then:
 git add -A
