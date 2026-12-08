@@ -27,6 +27,10 @@ match_questions.py        # 9. repeated-question clusters + hot topics
 build_freq_xlsx.py        # 10. 03 Repeated Questions - Frequency Analysis.xlsx
 gen_hindi_answers.js      # 11. optional: Hindi model answers (resume-safe)
 build_hindi_docx.js       # 12. 04 Most Repeated Questions - Hindi Answers.docx
+likely_questions.py       # 13. Semester 1 most-likely ranking -> data/likely_sem1.json
+build_sem1_focus.js       # 14. 05 Semester 1 - Exam Focus Pack.docx
+gen_sem1_answers.js       # 15. optional: 40 more Hindi answers for Semester 1 (resume-safe)
+build_sem1_hindi_docx.js  # 16. 06 Semester 1 - Hindi Answers.docx
 ```
 
 ## Inventory
@@ -59,6 +63,10 @@ build_hindi_docx.js       # 12. 04 Most Repeated Questions - Hindi Answers.docx
 | `match_questions.py` | clusters repeated questions across sessions, per (semester, subject-code) |
 | `gen_hindi_answers.js` | generates Hindi model answers for the top repeated questions (resume-safe; z-ai SDK) |
 | `build_hindi_docx.js` | builds `04 Most Repeated Questions - Hindi Answers.docx` |
+| `likely_questions.py` | ranks Semester 1 repeated questions by frequency + recency into most-likely lists (`data/likely_sem1.json`) |
+| `build_sem1_focus.js` | builds `05 Semester 1 - Exam Focus Pack.docx` (most repeated + most likely + hot topics per subject) |
+| `gen_sem1_answers.js` | generates the 40 additional Semester 1 Hindi answers, ids 87-126 (resume-safe; z-ai SDK) |
+| `build_sem1_hindi_docx.js` | builds `06 Semester 1 - Hindi Answers.docx` (all 57 repeated questions, ranks marked) |
 | `patch_docx_footers.py` | post-processes the Hindi docx for WPS compatibility |
 | `fix_toc_dup.py` | removes a duplicated TOC entry in the Hindi docx |
 | `split_3year.py` | the original 2025-only splitter (session PDFs + CSV index) |
