@@ -42,13 +42,13 @@ const allNoBorders = { top: NB, bottom: NB, left: NB, right: NB, insideHorizonta
 function asciiWidthFactor(text) {
   // CJK chars ~2x wider than Latin at same pt
   let cjk = 0, latin = 0;
-  for (const ch of text) if (/[\u4e00-\u9fff\u0900-\u097f]/.test(ch)) cjk++; else latin++;
+  for (const ch of text) if (/[\u4e00-\u9fffऀ-ॿ]/.test(ch)) cjk++; else latin++;
   return cjk + latin > 0 ? (cjk * 2 + latin) / (cjk + latin) : 2;
 }
 
 function splitTitleLines(title, charsPerLine) {
   if (title.length <= charsPerLine) return [title];
-  const breakAfter = new Set([..., ";:!?".split(""), ..."-_ /", " ", "\t", "\u2014", "\u2013"]);
+  const breakAfter = new Set([..." .,.;:!""", ..."/_-", "\t", "\u2014", "\u2013"]);
   const lines = [];
   let remaining = title;
   while (remaining.length > charsPerLine) {
@@ -343,8 +343,8 @@ const howToUse = [
       text: "हिंदी में नोट", bold: true, size: 24, color: P.primary, font: HINDI_FONT,
     })],
   }),
-  hindiPara("यह मार्गदर्शिका आई.एल.बी. 3-वर्षीय पाठ्यक्रम के 86 सर्वाधिक दोहराए गए प्रश्नों के हिंदी मॉडल उत्तर देती है। प्रत्येक उत्तर तीन भागों में है - संक्षिप्त उत्तर, मुख्य विवेचन और निष्कर्ष। पहले सभी प्रश्नों के संक्षिप्त उत्तर याद करें, फिर विस्तृत उत्तर पढ़ें और अंतिम पिछले दो सत्रों के प्रश्नपत्रों से स्वयं का परीक्षण करें।"),
-  hindiPara("कृपया ध्यान दें: ये उत्तर एक भाषा-मॉडल (AI) द्वारा बनाए गए सांदर्भिक उत्तर हैं। परीक्षा में लिखने से पहले अपने पाठ्यपुस्तक, अधिनियम के मूल पाठ और शिक्षक के निर्देश से मिलान कर लें। प्रश्नों का पाठ स्कैन की गई प्रतिलिपियों से OCR द्वारा निकाला गया है, इसलिए कुल शब्दों में थोड़ी त्रुटि संभव है।"),
+  hindiPara("यह मार्गदर्शिका आई.एल.बी. 3-वर्षीय पाठ्यक्रम के 86 सर्वाधिक दोहराए गए प्रश्नों के हिंदी मॉडल उत्तर देती है। प्रत्येक उत्तर तीन भागों में है - संक्षिप्त उत्तर, मुख्य विवेचन और निष्कर्ष। पहले सभी प्रश्नों के संक्षिप्त उत्तर याद करें, फिर विस्तार उत्तर पढ़ें और अंतिम पिछले दो सत्रों के प्रश्नपत्रों से स्वयं का परीक्षण करें।"),
+  hindiPara("कृपया ध्यान दें: ये उत्तर एक भाषा-मॉडल (AI) द्वारा बनाए गए संदर्भ उत्तर हैं। परीक्षा में लिखने से पहले अपने पाठ्यपुस्तक, अधिनियम के मूल पाठ और शिक्षक के निर्देश से मिलान कर लें। प्रश्नों का पाठ स्कैन की गई प्रतिलिपियों से OCR द्वारा निकाला गया है, इसलिए कुल शब्दों में थोड़ी त्रुटि संभव है।"),
 ];
 
 const semTitles = {
@@ -377,7 +377,7 @@ for (const sem of [1, 2, 3, 4, 5, 6]) {
       bodyChildren.push(new Paragraph({
         spacing: { after: 100, line: 312 },
         children: [new TextRun({
-          text: "[इस प्रश्न का उत्तर उपलब्ध नहीं है - कृपया पुनः त्रुटि करें]",
+          text: "[इस प्रश्न का उत्तर उपलब्ध नहीं है - कृपया पुनः त्वरित करें]",
           italics: true, size: 22, color: "707070", font: HINDI_FONT,
         })],
       }));
