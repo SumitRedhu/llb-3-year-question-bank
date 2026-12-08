@@ -75,4 +75,4 @@ Adding a new session (e.g. "LLB 3 Year May 2026.pdf") is a **four-command job** 
 - A paper is included only if its printed header says "Common with LL.B. (Hons.) 3 Year Course" or is headed directly for the 3-Year course; 5-Year-only papers were dropped.
 - Scan defects (rotated pages, two-up COVID booklets, duplicate scans, mixed sessions) were detected and fixed automatically — see `docs/analysis-summary.md`.
 - The ~1 GB of source scans and the OCR page cache are deliberately **not** stored in this repo; everything can be regenerated from the catalogue and sources.
-- These papers belong to the university: decide visibility deliberately (see `docs/uploading-the-big-files.md`) — the safe default is private, shared with collaborators.
+- These papers belong to the university. Visibility was decided deliberately: this repository stays **public on purpose** — the owner accepts that anyone with the link can read the papers, so batchmates need no account or collaborator access (see `docs/uploading-the-big-files.md`).
