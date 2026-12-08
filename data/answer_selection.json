@@ -1,0 +1,1243 @@
+[
+ {
+  "id": 1,
+  "sem": 1,
+  "subject": "Company Law",
+  "code": "507",
+  "freq": 7,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2016",
+   "Nov 2017",
+   "Nov 2018",
+   "Nov 2019",
+   "Feb 2022",
+   "Nov 2025"
+  ],
+  "question": "Define Memorandum of association and what are the"
+ },
+ {
+  "id": 2,
+  "sem": 1,
+  "subject": "Company Law",
+  "code": "507",
+  "freq": 4,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2019",
+   "Nov 2023",
+   "Dec 2024"
+  ],
+  "question": "What are the Articles of Association? Distinguish between Memorandum of association and Article of Association"
+ },
+ {
+  "id": 3,
+  "sem": 1,
+  "subject": "Company Law",
+  "code": "507",
+  "freq": 4,
+  "sessions": [
+   "Nov 2017",
+   "Dec 2022",
+   "Nov 2023",
+   "Dec 2024"
+  ],
+  "question": "Discuss in brief, the doctrine of ultra virus. Examine in brief, the consequences of ultra-virus acts of a company"
+ },
+ {
+  "id": 4,
+  "sem": 1,
+  "subject": "Constitutional Law-I",
+  "code": "504",
+  "freq": 4,
+  "sessions": [
+   "Nov 2016",
+   "Nov 2018",
+   "Nov 2019",
+   "Nov 2025"
+  ],
+  "question": "\"Preamble is key to open the minds of makers\". Comment. Discuss the importance to the Preamble of Indian Constitution"
+ },
+ {
+  "id": 5,
+  "sem": 1,
+  "subject": "Constitutional Law-I",
+  "code": "504",
+  "freq": 4,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2017",
+   "Nov 2018",
+   "Nov 2025"
+  ],
+  "question": "Discuss the Rights of Minorities to establish and administer educational Institutions"
+ },
+ {
+  "id": 6,
+  "sem": 1,
+  "subject": "Constitutional Law-I",
+  "code": "504",
+  "freq": 4,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2016",
+   "Nov 2017",
+   "Nov 2019"
+  ],
+  "question": "14 of the Indian constitution. Refer to case law"
+ },
+ {
+  "id": 7,
+  "sem": 1,
+  "subject": "Family Law-I",
+  "code": "502",
+  "freq": 7,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2016",
+   "Nov 2017",
+   "Nov 2018",
+   "Jul 2021",
+   "Feb 2022",
+   "Dec 2024"
+  ],
+  "question": "State the general rule of succession under the Hindu Succession Act, 1956, What are the provisions made in the Hindu Succession Act for succession to the property of a Hindu female?"
+ },
+ {
+  "id": 8,
+  "sem": 1,
+  "subject": "Family Law-I",
+  "code": "502",
+  "freq": 5,
+  "sessions": [
+   "Dec 2015",
+   "Feb 2022",
+   "May 2023",
+   "Dec 2024",
+   "Nov 2025"
+  ],
+  "question": "What are the essential conditions of a y under The Hindu Marriage Act, 1955"
+ },
+ {
+  "id": 9,
+  "sem": 1,
+  "subject": "Family Law-I",
+  "code": "502",
+  "freq": 3,
+  "sessions": [
+   "Nov 2017",
+   "Nov 2019",
+   "Feb 2022"
+  ],
+  "question": "Discuss the relative Importance ofeachsource"
+ },
+ {
+  "id": 10,
+  "sem": 1,
+  "subject": "Law of Contract",
+  "code": "501",
+  "freq": 3,
+  "sessions": [
+   "Nov 2018",
+   "Feb 2022",
+   "Dec 2024"
+  ],
+  "question": "Examine the doctrine of \"Frustration of Contract\" with the help of decided cases"
+ },
+ {
+  "id": 11,
+  "sem": 1,
+  "subject": "Law of Contract",
+  "code": "501",
+  "freq": 3,
+  "sessions": [
+   "Nov 2016",
+   "Nov 2018",
+   "Dec 2024"
+  ],
+  "question": "\"Acceptance is to offer what a lighted match is to train of gun powder\". Comment"
+ },
+ {
+  "id": 12,
+  "sem": 1,
+  "subject": "Law of Crimes-I",
+  "code": "503",
+  "freq": 2,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2019"
+  ],
+  "question": "What is the difference between Murder and Culpable Homicide ?"
+ },
+ {
+  "id": 13,
+  "sem": 1,
+  "subject": "Law of Torts",
+  "code": "505",
+  "freq": 3,
+  "sessions": [
+   "Nov 2016",
+   "Nov 2017",
+   "Dec 2024"
+  ],
+  "question": "Define Defamation. Explain the defences for defamation"
+ },
+ {
+  "id": 14,
+  "sem": 1,
+  "subject": "Law of Torts",
+  "code": "505",
+  "freq": 3,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2017",
+   "Nov 2019"
+  ],
+  "question": "Discuss the composition and jurisdiction of National Commission under the Consumer (Protection) Act, 1986, ioe"
+ },
+ {
+  "id": 15,
+  "sem": 1,
+  "subject": "Professional Ethics and Professional Accounting System",
+  "code": "506",
+  "freq": 4,
+  "sessions": [
+   "Nov 2016",
+   "Nov 2017",
+   "Nov 2019",
+   "Nov 2023"
+  ],
+  "question": "Discuss historical background of legal profession in India"
+ },
+ {
+  "id": 16,
+  "sem": 1,
+  "subject": "Professional Ethics and Professional Accounting System",
+  "code": "506",
+  "freq": 4,
+  "sessions": [
+   "Nov 2016",
+   "Nov 2018",
+   "Nov 2019",
+   "Dec 2022"
+  ],
+  "question": "Discuss the establishment of State Bar Councils"
+ },
+ {
+  "id": 17,
+  "sem": 1,
+  "subject": "Professional Ethics and Professional Accounting System",
+  "code": "506",
+  "freq": 3,
+  "sessions": [
+   "Nov 2016",
+   "Nov 2018",
+   "Dec 2024"
+  ],
+  "question": "What are the powers of State Bar Councils to punish for professional and other misconduct ? 14 9626-P-2-Q-9(18) (2) 9626"
+ },
+ {
+  "id": 18,
+  "sem": 2,
+  "subject": "Constitutional Law-II",
+  "code": "603",
+  "freq": 3,
+  "sessions": [
+   "May 2016",
+   "May 2017",
+   "May 2023"
+  ],
+  "question": "(a) Ordinance (b) Position of Governor (c) Original Jurisdiction of Supreme Court (d) Writ jurisdiction of High Court (e) Right to Property (f) Territorial Nexus (g) Basic theory (h) Doctrine of Pleasure 3639 LL, od oe"
+ },
+ {
+  "id": 19,
+  "sem": 2,
+  "subject": "Family Law-II",
+  "code": "602",
+  "freq": 3,
+  "sessions": [
+   "May 2017",
+   "May 2018",
+   "May 2025"
+  ],
+  "question": "What are the essential requirements for solemnization of marriage under the Special Marriage Act, 1954?"
+ },
+ {
+  "id": 20,
+  "sem": 2,
+  "subject": "Family Law-II",
+  "code": "602",
+  "freq": 3,
+  "sessions": [
+   "May 2016",
+   "May 2017",
+   "Jul 2022"
+  ],
+  "question": "Explain the various grounds on which a Muslim wife can obtain the divorce"
+ },
+ {
+  "id": 21,
+  "sem": 2,
+  "subject": "Information Technology (Cyber Law)",
+  "code": "606",
+  "freq": 2,
+  "sessions": [
+   "May 2018",
+   "May 2024"
+  ],
+  "question": "Discuss in detail about Penalties, compensation and adjudication under the Information Technology Act, 2000"
+ },
+ {
+  "id": 22,
+  "sem": 2,
+  "subject": "Public International Law",
+  "code": "604",
+  "freq": 4,
+  "sessions": [
+   "May 2016",
+   "May 2018",
+   "Dec 2019",
+   "Jul 2022"
+  ],
+  "question": "Write an essay on National Commission on Human Rights. or"
+ },
+ {
+  "id": 23,
+  "sem": 2,
+  "subject": "Public International Law",
+  "code": "604",
+  "freq": 3,
+  "sessions": [
+   "May 2016",
+   "May 2018",
+   "May 2024"
+  ],
+  "question": "Can municipal law override international law and vice versa ? Discuss the relationship between the two legal systems. 14 . y do customary intert ational law and trealy law yd stomary interna al"
+ },
+ {
+  "id": 24,
+  "sem": 2,
+  "subject": "Right to Information Law",
+  "code": "605",
+  "freq": 5,
+  "sessions": [
+   "May 2016",
+   "Nov 2019",
+   "Jul 2021",
+   "Dec 2022",
+   "May 2023"
+  ],
+  "question": "Discuss the constitution, powers and functions of the Central. Information Commission under the RTI Act, 2005"
+ },
+ {
+  "id": 25,
+  "sem": 2,
+  "subject": "Right to Information Law",
+  "code": "605",
+  "freq": 3,
+  "sessions": [
+   "Dec 2022",
+   "May 2023",
+   "May 2025"
+  ],
+  "question": "Authorities as per Right to Information Act, 2005"
+ },
+ {
+  "id": 26,
+  "sem": 2,
+  "subject": "Right to Information Law",
+  "code": "605",
+  "freq": 3,
+  "sessions": [
+   "Jul 2021",
+   "Dec 2022",
+   "May 2023"
+  ],
+  "question": "Discuss the scope of Right to Information"
+ },
+ {
+  "id": 27,
+  "sem": 2,
+  "subject": "Special Contract",
+  "code": "601",
+  "freq": 3,
+  "sessions": [
+   "May 2018",
+   "May 2024",
+   "May 2025"
+  ],
+  "question": "Define Bailment. Discuss various rights and duties of Bailor and Bailee"
+ },
+ {
+  "id": 28,
+  "sem": 3,
+  "subject": "Administrative Law",
+  "code": "703",
+  "freq": 3,
+  "sessions": [
+   "Nov 2017",
+   "Nov 2018",
+   "Dec 2024"
+  ],
+  "question": "Discuss the constitution, Powers and Procedure of Administrative Tribunals"
+ },
+ {
+  "id": 29,
+  "sem": 3,
+  "subject": "Banking Law including Negotiable Instruments Act",
+  "code": "707",
+  "freq": 5,
+  "sessions": [
+   "Nov 2017",
+   "Nov 2019",
+   "Feb 2022",
+   "Dec 2022",
+   "Nov 2025"
+  ],
+  "question": "Write on explanatory note on the functions of Commercial Bank of India"
+ },
+ {
+  "id": 30,
+  "sem": 3,
+  "subject": "Banking Law including Negotiable Instruments Act",
+  "code": "707",
+  "freq": 4,
+  "sessions": [
+   "Nov 2017",
+   "Nov 2019",
+   "Feb 2022",
+   "Dec 2024"
+  ],
+  "question": "Define Bill of Exchange and what are the distinction 8 1D between Bill of Exchange and cheque tg"
+ },
+ {
+  "id": 31,
+  "sem": 3,
+  "subject": "Banking Law including Negotiable Instruments Act",
+  "code": "707",
+  "freq": 4,
+  "sessions": [
+   "Nov 2016",
+   "Nov 2017",
+   "Nov 2019",
+   "Feb 2022"
+  ],
+  "question": "Explain the structure of Banking System in India"
+ },
+ {
+  "id": 32,
+  "sem": 3,
+  "subject": "Competition Law",
+  "code": "704",
+  "freq": 4,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2016",
+   "Nov 2017",
+   "Dec 2024"
+  ],
+  "question": "Explain various powers of chairperson of competition commission of India. 9637-1 OC -(P-3)(Q-9)(16) P.T. 0"
+ },
+ {
+  "id": 33,
+  "sem": 3,
+  "subject": "Competition Law",
+  "code": "704",
+  "freq": 3,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2017",
+   "Dec 2022"
+  ],
+  "question": "J. The structure of the Competition Commission of India is unique and deals with all related problems of competition in India. What are the powers and functions of the Indian Competition Commission? Suggest some valuable suggestions to make it more effective"
+ },
+ {
+  "id": 34,
+  "sem": 3,
+  "subject": "Competition Law",
+  "code": "704",
+  "freq": 3,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2016",
+   "Nov 2019"
+  ],
+  "question": "Discuss in detail the salient features of the foreign trade (Development Regulation) Act, 1992"
+ },
+ {
+  "id": 35,
+  "sem": 3,
+  "subject": "Jurisprudence",
+  "code": "701",
+  "freq": 5,
+  "sessions": [
+   "Nov 2016",
+   "Nov 2017",
+   "Dec 2022",
+   "Nov 2023",
+   "Dec 2024"
+  ],
+  "question": "Discuss the concept/and scope of Jurisprudence. How does it differ from legal theory ?"
+ },
+ {
+  "id": 36,
+  "sem": 3,
+  "subject": "Jurisprudence",
+  "code": "701",
+  "freq": 4,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2017",
+   "Nov 2019",
+   "Dec 2024"
+  ],
+  "question": "Law. How is Comparative Law relevant in the Indian context ?"
+ },
+ {
+  "id": 37,
+  "sem": 3,
+  "subject": "Labour and Industrial Law-I",
+  "code": "706",
+  "freq": 4,
+  "sessions": [
+   "Nov 2016",
+   "Nov 2017",
+   "Nov 2018",
+   "Nov 2025"
+  ],
+  "question": "Discuss the rules of registration and cancellation of Trade Union under Trade Unions Act, 1926"
+ },
+ {
+  "id": 38,
+  "sem": 3,
+  "subject": "Labour and Industrial Law-I",
+  "code": "706",
+  "freq": 3,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2016",
+   "Nov 2017"
+  ],
+  "question": "Discuss the provisions relating to the reference of disputes to Boards and Court of Enquiry under the Industrial Dispute Act, 1947"
+ },
+ {
+  "id": 39,
+  "sem": 3,
+  "subject": "Law of Crimes-II",
+  "code": "702",
+  "freq": 3,
+  "sessions": [
+   "Nov 2016",
+   "Nov 2019",
+   "Dec 2024"
+  ],
+  "question": "Explain trial before a court of session"
+ },
+ {
+  "id": 40,
+  "sem": 3,
+  "subject": "Principles of Taxation Law",
+  "code": "705",
+  "freq": 6,
+  "sessions": [
+   "Nov 2016",
+   "Nov 2017",
+   "Nov 2018",
+   "Nov 2019",
+   "Feb 2022",
+   "Dec 2022"
+  ],
+  "question": "Explain the set off and carry forward of losses"
+ },
+ {
+  "id": 41,
+  "sem": 3,
+  "subject": "Principles of Taxation Law",
+  "code": "705",
+  "freq": 4,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2016",
+   "Nov 2018",
+   "Nov 2025"
+  ],
+  "question": "Examine, in brief, the Assessment Procedure under the Income Tax Act"
+ },
+ {
+  "id": 42,
+  "sem": 3,
+  "subject": "Principles of Taxation Law",
+  "code": "705",
+  "freq": 4,
+  "sessions": [
+   "Nov 2017",
+   "Feb 2022",
+   "Dec 2022",
+   "Nov 2025"
+  ],
+  "question": "Discuss the provisions ofRebateofIncome Tax"
+ },
+ {
+  "id": 43,
+  "sem": 4,
+  "subject": "Environmental Law",
+  "code": "802",
+  "freq": 4,
+  "sessions": [
+   "May 2016",
+   "May 2017",
+   "May 2018",
+   "May 2024"
+  ],
+  "question": "What is the Public Liability Insurance Act, 1991, and what are its objectives in the context of environmental protection and compensation ?"
+ },
+ {
+  "id": 44,
+  "sem": 4,
+  "subject": "Environmental Law",
+  "code": "802",
+  "freq": 3,
+  "sessions": [
+   "May 2017",
+   "May 2018",
+   "May 2023"
+  ],
+  "question": "What is the Role of Public Interest litigation in Protection of Environment? or Write a note on Green Tribunals Act, 2010"
+ },
+ {
+  "id": 45,
+  "sem": 4,
+  "subject": "Environmental Law",
+  "code": "802",
+  "freq": 3,
+  "sessions": [
+   "May 2016",
+   "May 2018",
+   "May 2023"
+  ],
+  "question": "What are the sources, effects and Remedies against noise pollution"
+ },
+ {
+  "id": 46,
+  "sem": 4,
+  "subject": "Equity and Trust",
+  "code": "805",
+  "freq": 4,
+  "sessions": [
+   "May 2016",
+   "May 2018",
+   "Jul 2021",
+   "May 2024"
+  ],
+  "question": "Describe the classification or kinds of trust-under the Indian Trust Act, 1882"
+ },
+ {
+  "id": 47,
+  "sem": 4,
+  "subject": "Equity and Trust",
+  "code": "805",
+  "freq": 4,
+  "sessions": [
+   "May 2016",
+   "May 2017",
+   "Jul 2021",
+   "May 2024"
+  ],
+  "question": "Define the conce f equity, its relevance and application in Indian legal system"
+ },
+ {
+  "id": 48,
+  "sem": 4,
+  "subject": "Equity and Trust",
+  "code": "805",
+  "freq": 3,
+  "sessions": [
+   "May 2017",
+   "Jul 2021",
+   "May 2024"
+  ],
+  "question": "What are the power and rights of trustees ?"
+ },
+ {
+  "id": 49,
+  "sem": 4,
+  "subject": "Labour and Industrial Law-II",
+  "code": "803",
+  "freq": 3,
+  "sessions": [
+   "May 2017",
+   "May 2018",
+   "Jul 2021"
+  ],
+  "question": "Assess the provisions of law relating to the appeals against the Standing Order under the Industrial Employment (Standing Orders) Act, 1946"
+ },
+ {
+  "id": 50,
+  "sem": 4,
+  "subject": "Penology and Victimology",
+  "code": "806",
+  "freq": 3,
+  "sessions": [
+   "May 2018",
+   "May 2023",
+   "May 2024"
+  ],
+  "question": "What measures can be adopted for the improvement of Prison system in India ? np A)"
+ },
+ {
+  "id": 51,
+  "sem": 4,
+  "subject": "Penology and Victimology",
+  "code": "806",
+  "freq": 3,
+  "sessions": [
+   "May 2017",
+   "May 2018",
+   "May 2024"
+  ],
+  "question": "Write an analytical note on the concept and scope of victimology with reference to India"
+ },
+ {
+  "id": 52,
+  "sem": 4,
+  "subject": "Property Law",
+  "code": "804",
+  "freq": 4,
+  "sessions": [
+   "May 2016",
+   "May 2018",
+   "May 2023",
+   "May 2025"
+  ],
+  "question": "Explain the law relating to revocation of Gifts. Examine critically the various modes of determination of Lease"
+ },
+ {
+  "id": 53,
+  "sem": 4,
+  "subject": "Property Law",
+  "code": "804",
+  "freq": 3,
+  "sessions": [
+   "May 2016",
+   "May 2018",
+   "May 2025"
+  ],
+  "question": "Explain the following : (i) What are the essential elements for a valid gift? (ii) . What are liabilities lessor? (iii) What is.priority? (iv) What are,the kinds of mortgage? (v) Who is ostensible owner? (vi) What is fraudulent transfer? (vii) . What is vested interest? (viii) What is the subject matter of transfer under Transfer of Property Act? 9644"
+ },
+ {
+  "id": 54,
+  "sem": 5,
+  "subject": "Alternate Dispute Resolution Systems (ADR)",
+  "code": "903",
+  "freq": 5,
+  "sessions": [
+   "Dec 2015",
+   "May 2016",
+   "Nov 2023",
+   "May 2024",
+   "Nov 2025"
+  ],
+  "question": "What is foreign award ? Discuss the law relating to its enforcement"
+ },
+ {
+  "id": 55,
+  "sem": 5,
+  "subject": "Alternate Dispute Resolution Systems (ADR)",
+  "code": "903",
+  "freq": 4,
+  "sessions": [
+   "Nov 2017",
+   "May 2018",
+   "Dec 2022",
+   "May 2024"
+  ],
+  "question": "Explain the role of ADR in settlement of family disputes. Give your suggestions for the effective role. 14 9649250 -(P-3)(Q-9)(24)"
+ },
+ {
+  "id": 56,
+  "sem": 5,
+  "subject": "Alternate Dispute Resolution Systems (ADR)",
+  "code": "903",
+  "freq": 3,
+  "sessions": [
+   "May 2016",
+   "Nov 2016",
+   "Nov 2025"
+  ],
+  "question": "Who is conciliator ? Discuss his role under Arbitration and Conciliation Act, 1996"
+ },
+ {
+  "id": 57,
+  "sem": 5,
+  "subject": "Civil Procedure Code and Limitation",
+  "code": "901",
+  "freq": 6,
+  "sessions": [
+   "Dec 2015",
+   "May 2016",
+   "Nov 2016",
+   "May 2017",
+   "May 2018",
+   "May 2023"
+  ],
+  "question": "What are the grounds for condonation of delay under law of limitation ? Discuss"
+ },
+ {
+  "id": 58,
+  "sem": 5,
+  "subject": "Civil Procedure Code and Limitation",
+  "code": "901",
+  "freq": 5,
+  "sessions": [
+   "May 2016",
+   "Nov 2016",
+   "Dec 2022",
+   "May 2024",
+   "May 2025"
+  ],
+  "question": "What is execution ? What are the modes of execution ?"
+ },
+ {
+  "id": 59,
+  "sem": 5,
+  "subject": "Civil Procedure Code and Limitation",
+  "code": "901",
+  "freq": 3,
+  "sessions": [
+   "Nov 2017",
+   "Nov 2019",
+   "May 2025"
+  ],
+  "question": "What do you mean by Temporary Injunction ? Explain, in brief, the grounds of issuance of orders of temporary injunction under CPC"
+ },
+ {
+  "id": 60,
+  "sem": 5,
+  "subject": "Drafting, Pleading and Conveyancing",
+  "code": "902",
+  "freq": 5,
+  "sessions": [
+   "May 2016",
+   "Nov 2016",
+   "May 2017",
+   "May 2018",
+   "May 2025"
+  ],
+  "question": "What is sale deed? Discuss the essentials of sale deed"
+ },
+ {
+  "id": 61,
+  "sem": 5,
+  "subject": "Drafting, Pleading and Conveyancing",
+  "code": "902",
+  "freq": 3,
+  "sessions": [
+   "May 2017",
+   "May 2018",
+   "Nov 2025"
+  ],
+  "question": "Draft a petition for divorce on ground of cruelty under Hindu Marriage Act, 1955"
+ },
+ {
+  "id": 62,
+  "sem": 5,
+  "subject": "Drafting, Pleading and Conveyancing",
+  "code": "902",
+  "freq": 3,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2017",
+   "May 2018"
+  ],
+  "question": "Drafta bail application in case of a non-bailable offence"
+ },
+ {
+  "id": 63,
+  "sem": 5,
+  "subject": "Foreign Trade Law",
+  "code": "906",
+  "freq": 5,
+  "sessions": [
+   "May 2016",
+   "Nov 2016",
+   "May 2017",
+   "May 2018",
+   "Nov 2019"
+  ],
+  "question": "Explain Trade Related investment Measures in detail"
+ },
+ {
+  "id": 64,
+  "sem": 5,
+  "subject": "Foreign Trade Law",
+  "code": "906",
+  "freq": 4,
+  "sessions": [
+   "May 2016",
+   "May 2018",
+   "Nov 2018",
+   "May 2024"
+  ],
+  "question": "Explain various objectives of GATT in detail"
+ },
+ {
+  "id": 65,
+  "sem": 5,
+  "subject": "Foreign Trade Law",
+  "code": "906",
+  "freq": 4,
+  "sessions": [
+   "May 2016",
+   "May 2017",
+   "Nov 2017",
+   "Nov 2019"
+  ],
+  "question": "Discuss the salient features of the \"General Agreement on Trade in Services\""
+ },
+ {
+  "id": 66,
+  "sem": 5,
+  "subject": "Insurance Law",
+  "code": "907",
+  "freq": 10,
+  "sessions": [
+   "Dec 2015",
+   "May 2016",
+   "Nov 2016",
+   "Nov 2018",
+   "Nov 2019",
+   "Jul 2021",
+   "Dec 2022",
+   "May 2023",
+   "Dec 2024",
+   "May 2025"
+  ],
+  "question": "Explain the nature and scope of Life Insurance ? What are the essential for the formation of insurance contract ?"
+ },
+ {
+  "id": 67,
+  "sem": 5,
+  "subject": "Insurance Law",
+  "code": "907",
+  "freq": 10,
+  "sessions": [
+   "Dec 2015",
+   "May 2016",
+   "Nov 2016",
+   "Nov 2018",
+   "Nov 2019",
+   "Jul 2021",
+   "Feb 2022",
+   "Dec 2022",
+   "Dec 2024",
+   "May 2025"
+  ],
+  "question": "What do you understand by perils of the sea ? Explain"
+ },
+ {
+  "id": 68,
+  "sem": 5,
+  "subject": "Insurance Law",
+  "code": "907",
+  "freq": 8,
+  "sessions": [
+   "May 2016",
+   "Nov 2016",
+   "May 2017",
+   "Nov 2018",
+   "Nov 2019",
+   "Jul 2021",
+   "Dec 2022",
+   "Dec 2024"
+  ],
+  "question": "Write detailed note on Public Liability Insurance"
+ },
+ {
+  "id": 69,
+  "sem": 5,
+  "subject": "Law of Corporate Finance",
+  "code": "904",
+  "freq": 5,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2016",
+   "May 2017",
+   "May 2018",
+   "May 2024"
+  ],
+  "question": "What do you mean by dematerialisation and rematerialisation ? Explain the role of depositories in this regard. 14 ee EE, ("
+ },
+ {
+  "id": 70,
+  "sem": 5,
+  "subject": "Law of Corporate Finance",
+  "code": "904",
+  "freq": 4,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2016",
+   "Jul 2022",
+   "May 2025"
+  ],
+  "question": "What is the creation of charge? Explain fixed and floating charges with the help of decided cases"
+ },
+ {
+  "id": 71,
+  "sem": 5,
+  "subject": "Law of Corporate Finance",
+  "code": "904",
+  "freq": 4,
+  "sessions": [
+   "May 2016",
+   "May 2017",
+   "May 2018",
+   "May 2024"
+  ],
+  "question": "Discuss in detail the importance of corporate finance. How many types of capital may be used by a public limited company incorporated after 2013 ?"
+ },
+ {
+  "id": 72,
+  "sem": 5,
+  "subject": "Private International Law",
+  "code": "905",
+  "freq": 12,
+  "sessions": [
+   "Dec 2015",
+   "May 2016",
+   "Nov 2016",
+   "May 2017",
+   "Nov 2017",
+   "May 2018",
+   "Nov 2018",
+   "Nov 2019",
+   "Jul 2021",
+   "Jul 2022",
+   "Nov 2023",
+   "May 2025"
+  ],
+  "question": "Jurisdiction and different kinds of Jurisdiction"
+ },
+ {
+  "id": 73,
+  "sem": 5,
+  "subject": "Private International Law",
+  "code": "905",
+  "freq": 6,
+  "sessions": [
+   "Dec 2015",
+   "Nov 2016",
+   "Nov 2017",
+   "May 2018",
+   "Jul 2021",
+   "Nov 2025"
+  ],
+  "question": "What is Succession ? Explain the various types of succession"
+ },
+ {
+  "id": 74,
+  "sem": 5,
+  "subject": "Private International Law",
+  "code": "905",
+  "freq": 5,
+  "sessions": [
+   "May 2018",
+   "Nov 2019",
+   "Jul 2021",
+   "Dec 2022",
+   "Dec 2024"
+  ],
+  "question": "Discuss the doctrine of \"Proper Law' of contract under Pvt. International Law ?"
+ },
+ {
+  "id": 75,
+  "sem": 6,
+  "subject": "Financial Market Regulations",
+  "code": "1005",
+  "freq": 6,
+  "sessions": [
+   "Dec 2015",
+   "May 2016",
+   "May 2017",
+   "Nov 2017",
+   "May 2018",
+   "Dec 2024"
+  ],
+  "question": "Discuss in detail the functions of the financial market. \"Mutual fund is a fund established in the form of trust.\" Elaborate with reference to establishment structure. 9668-A- ASo -(P-3)(Q-9)(24)"
+ },
+ {
+  "id": 76,
+  "sem": 6,
+  "subject": "Financial Market Regulations",
+  "code": "1005",
+  "freq": 5,
+  "sessions": [
+   "May 2016",
+   "Nov 2016",
+   "May 2018",
+   "Jul 2021",
+   "Nov 2023"
+  ],
+  "question": "Write short notes on : (a) Acquisition , (b) Merger (c) Amalgamation"
+ },
+ {
+  "id": 77,
+  "sem": 6,
+  "subject": "Financial Market Regulations",
+  "code": "1005",
+  "freq": 5,
+  "sessions": [
+   "Dec 2015",
+   "May 2016",
+   "May 2017",
+   "Nov 2017",
+   "May 2018"
+  ],
+  "question": "Explain the features of Credit derivatives"
+ },
+ {
+  "id": 78,
+  "sem": 6,
+  "subject": "Intellectual Property Law",
+  "code": "1002",
+  "freq": 6,
+  "sessions": [
+   "May 2016",
+   "Nov 2016",
+   "May 2017",
+   "May 2018",
+   "Dec 2022",
+   "May 2025"
+  ],
+  "question": "What is the procedure for obtaining a Patent under Patent Act, 1970? Can an invention which is based on traditional knowledge be patented?"
+ },
+ {
+  "id": 79,
+  "sem": 6,
+  "subject": "Intellectual Property Law",
+  "code": "1002",
+  "freq": 6,
+  "sessions": [
+   "May 2016",
+   "Nov 2016",
+   "May 2018",
+   "Nov 2018",
+   "Nov 2019",
+   "Dec 2024"
+  ],
+  "question": "Define intellectual property. Discuss the nature, origin and development of the intellectual property rights in India"
+ },
+ {
+  "id": 80,
+  "sem": 6,
+  "subject": "Intellectual Property Law",
+  "code": "1002",
+  "freq": 6,
+  "sessions": [
+   "Nov 2017",
+   "Nov 2018",
+   "Nov 2019",
+   "Jul 2021",
+   "Nov 2023",
+   "Dec 2024"
+  ],
+  "question": "What do you mean by Patentable Inventions ? Discuss in detail. Discuss in detail the rights and obligations of a Patentee"
+ },
+ {
+  "id": 81,
+  "sem": 6,
+  "subject": "Interpretation of Statutes and Principles of Legislation",
+  "code": "1003",
+  "freq": 5,
+  "sessions": [
+   "Dec 2015",
+   "May 2016",
+   "May 2018",
+   "Nov 2023",
+   "Nov 2025"
+  ],
+  "question": "Define Interpretation. What is the difference between i 14 Interpretation and construction ?"
+ },
+ {
+  "id": 82,
+  "sem": 6,
+  "subject": "Interpretation of Statutes and Principles of Legislation",
+  "code": "1003",
+  "freq": 5,
+  "sessions": [
+   "Nov 2016",
+   "May 2017",
+   "Nov 2017",
+   "Jul 2020",
+   "May 2025"
+  ],
+  "question": "Explain the Principles of legislation. Is, relationship between law and Public opinion?"
+ },
+ {
+  "id": 83,
+  "sem": 6,
+  "subject": "Interpretation of Statutes and Principles of Legislation",
+  "code": "1003",
+  "freq": 5,
+  "sessions": [
+   "Nov 2016",
+   "Nov 2017",
+   "Nov 2018",
+   "Nov 2019",
+   "Dec 2024"
+  ],
+  "question": "What do you mean by Golden Rule of Interpretation ? Explain with the help of case law"
+ },
+ {
+  "id": 84,
+  "sem": 6,
+  "subject": "Land Law, Tenancy and Panchayat Laws",
+  "code": "1001",
+  "freq": 9,
+  "sessions": [
+   "May 2016",
+   "Nov 2018",
+   "Nov 2019",
+   "Jul 2020",
+   "Jul 2021",
+   "Jul 2022",
+   "Dec 2022",
+   "Dec 2024",
+   "Nov 2025"
+  ],
+  "question": "Discuss the powers and functions of Revenue Officers under the Punjab Land Revenue Act, 1887"
+ },
+ {
+  "id": 85,
+  "sem": 6,
+  "subject": "Land Law, Tenancy and Panchayat Laws",
+  "code": "1001",
+  "freq": 8,
+  "sessions": [
+   "Nov 2016",
+   "Nov 2017",
+   "May 2018",
+   "Nov 2018",
+   "Nov 2019",
+   "Jul 2020",
+   "Jul 2021",
+   "May 2025"
+  ],
+  "question": "What is the role of the Gram Panchayat in finance and taxation as per the Haryana Panchayati Raj Act?"
+ },
+ {
+  "id": 86,
+  "sem": 6,
+  "subject": "Land Law, Tenancy and Panchayat Laws",
+  "code": "1001",
+  "freq": 6,
+  "sessions": [
+   "Dec 2015",
+   "May 2016",
+   "Nov 2016",
+   "May 2017",
+   "Jul 2020",
+   "Nov 2025"
+  ],
+  "question": "What do you mean by Panchayat Samiti ? Discuss powers of Panchayat Samiti"
+ }
+]
