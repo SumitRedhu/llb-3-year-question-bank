@@ -23,8 +23,8 @@ deliverables.
 ## Original workspace layout
 
 The scripts were written for the build workspace and read/write these files at
-absolute paths. When re-running the pipeline, recreate that layout (or adjust the
-paths at the top of each script):
+absolute paths. When re-running the pipeline, recreate that layout (or adjust
+the paths at the top of each script):
 
 | Build workspace | This repo |
 |---|---|
